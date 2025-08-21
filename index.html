@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shokh Estate — Евродома, участки, коттеджи и квартиры</title>
+  <meta name="description" content="Риэлторская услуга: экономьте своё время — доверьте подбор, показ и сопровождение сделки профессионалам. Евродома, участки, коттеджи и квартиры в Ташкенте." />
+  <meta name="format-detection" content="telephone=no" />
+  <meta property="og:title" content="Shokh Estate — недвижимость Ташкента" />
+  <meta property="og:description" content="Евродома, участки, коттеджи и квартиры. Подбор и сопровождение сделки под ключ." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --card: #121821;
+      --muted: #9fb0c3;
+      --text: #e9f0f7;
+      --accent: #2fb67e;
+      --accent-2: #4ea1ff;
+      --ring: rgba(79, 209, 197, 0.35);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{ box-sizing:border-box }
+    html,body{ height:100% }
+    body{
+      margin:0; font:16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text); background: radial-gradient(1200px 600px at 85% -10%, rgba(79,161,255,.12), transparent 60%), radial-gradient(800px 500px at -10% 110%, rgba(47,182,126,.12), transparent 60%), var(--bg);
+      display:flex; align-items:center; justify-content:center; padding:24px;
+    }
+    .card{
+      width:min(980px, 100%); background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)) , var(--card); border-radius:var(--radius);
+      box-shadow:var(--shadow); padding:28px; position:relative; overflow:hidden;
+    }
+    .badge{
+      position:absolute; inset:auto 16px 16px auto; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.08); color:var(--muted);
+      padding:6px 10px; border-radius:999px; font-size:12px; backdrop-filter: blur(6px);
+    }
+    header{ display:flex; gap:18px; align-items:center; flex-wrap:wrap }
+    .logo{
+      width:72px; height:72px; border-radius:20px; background:linear-gradient(135deg, rgba(78,161,255,.25), rgba(47,182,126,.25));
+      display:grid; place-items:center; flex:0 0 72px; border:1px solid rgba(255,255,255,.18);
+    }
+    .logo img{ width:100%; height:100%; object-fit:cover; border-radius:18px; display:block }
+    .brand{ flex:1 1 auto }
+    .brand h1{ margin:0; font-size:clamp(24px, 3.2vw, 36px); letter-spacing:.2px }
+    .brand p{ margin:6px 0 0; color:var(--muted); max-width:60ch }
+    .cta{ margin-top:18px; display:flex; gap:12px; flex-wrap:wrap }
+    .cta a{
+      text-decoration:none; color:var(--text); background: linear-gradient(180deg, rgba(47,182,126,.18), rgba(47,182,126,.12));
+      padding:10px 14px; border-radius:12px; border:1px solid rgba(47,182,126,.35); font-weight:600; display:inline-flex; align-items:center; gap:8px;
+      box-shadow: 0 6px 16px rgba(47,182,126,.2);
+    }
+    .cta a:hover{ box-shadow: 0 10px 24px rgba(47,182,126,.28); transform: translateY(-1px) }
+
+    .grid{ display:grid; grid-template-columns:repeat(1, 1fr); gap:14px; margin-top:22px }
+    @media (min-width:720px){ .grid{ grid-template-columns:repeat(2, 1fr) } }
+
+    .link{
+      display:flex; align-items:center; gap:14px; padding:16px; border-radius:14px; background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08); text-decoration:none; color:var(--text); transition:.2s ease; position:relative; overflow:hidden
+    }
+    .link:hover{ transform: translateY(-1px); border-color: rgba(78,161,255,.35); box-shadow: 0 10px 24px rgba(78,161,255,.18) }
+    .link .ico{ width:42px; height:42px; flex:0 0 42px; display:grid; place-items:center; border-radius:10px; background:linear-gradient(135deg, rgba(78,161,255,.18), rgba(47,182,126,.18)); border:1px solid rgba(255,255,255,.14) }
+    .link h3{ margin:0; font-size:18px }
+    .link p{ margin:4px 0 0; color:var(--muted); font-size:14px }
+
+    footer{ margin-top:20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; color:var(--muted) }
+    .phone{ font-weight:700; letter-spacing:.3px }
+    .muted{ color:var(--muted) }
+
+    .tagline{
+      margin:18px 0 4px; padding:14px 16px; border-radius:12px; background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08); font-size:15px
+    }
+
+    /* Focus styles for accessibility */
+    a:focus-visible{ outline: 3px solid var(--ring); outline-offset: 3px; border-radius: 10px }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <span class="badge" aria-hidden="true">Недвижимость — Ташкент</span>
+
+    <header>
+      <!-- Замените src на путь к вашему логотипу (например, logo.png). -->
+      <div class="logo" aria-label="Логотип">
+        <img src="logo.jpg" alt="Логотип Shokh Estate" onerror="this.replaceWith(document.createElement('span'));"/>
+      </div>
+      <div class="brand">
+        <h1>Shokh Estate</h1>
+        <p>Евродома, участки, коттеджи и квартиры. Подбор, показ и юридическое сопровождение сделки <strong>под ключ</strong>.</p>
+        <div class="tagline">⚡️ Риэлторская услуга нового уровня: бережём ваше время, фильтруем лишнее и доводим сделку до ключей 🗝️</div>
+        <div class="cta">
+          <a href="tel:+998953780333" aria-label="Позвонить по номеру +998 95 378 03 33">
+            <!-- phone icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.32 1.77.59 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.11a2 2 0 0 1 2.11-.45c.84.27 1.71.47 2.61.59A2 2 0 0 1 22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Позвонить: +998 95 378 03 33
+          </a>
+          <a href="https://t.me/shokh_estate" target="_blank" rel="noopener" aria-label="Открыть личный Telegram">
+            <!-- tg icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.04 15.31 9.2 19a1 1 0 0 0 1.78.55l2.14-2.6 3.85 2.81a1.5 1.5 0 0 0 2.33-.94L22.95 4.5a1.2 1.2 0 0 0-1.59-1.34L2.35 10.38a1 1 0 0 0 .06 1.87l4.64 1.6 10.75-6.8-8.76 8.26Z" fill="currentColor"/></svg>
+            Написать в Telegram
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Ссылки на каналы и услуги">
+      <a class="link" href="https://t.me/Dom_X_Shokh" target="_blank" rel="noopener" aria-label="Канал: продажа евродомов, участков и коттеджей">
+        <div class="ico" aria-hidden="true">🏠</div>
+        <div>
+          <h3>Продажа евродомов, участков и коттеджей</h3>
+          <p>Актуальные варианты, проверенные документы, фото/видео.</p>
+        </div>
+      </a>
+
+      <a class="link" href="https://t.me/yevro_dom_arenda_shokh" target="_blank" rel="noopener" aria-label="Канал: аренда евродомов и коттеджей">
+        <div class="ico" aria-hidden="true">🔑</div>
+        <div>
+          <h3>Аренда евродомов и коттеджей</h3>
+          <p>Чистые объекты, честные условия, быстрый заезд.</p>
+        </div>
+      </a>
+
+      <a class="link" href="https://t.me/prodaja_kv_shokh" target="_blank" rel="noopener" aria-label="Канал: продажа квартир">
+        <div class="ico" aria-hidden="true">🏢</div>
+        <div>
+          <h3>Продажа квартир</h3>
+          <p>Европланировки, новостройки и вторичка — под ваш запрос.</p>
+        </div>
+      </a>
+
+      <a class="link" href="https://t.me/shokh_estate" target="_blank" rel="noopener" aria-label="Личный контакт в Telegram">
+        <div class="ico" aria-hidden="true">📲</div>
+        <div>
+          <h3>Личный контакт — Shokh</h3>
+          <p>Быстрая связь, консультация и подбор объектов.</p>
+        </div>
+      </a>
+    </section>
+
+    <footer>
+      <div class="muted">© <span id="y"></span> Shokh Estate. Все права защищены.</div>
+      <div class="phone">Тел.: <a class="muted" href="tel:+998953780333">+998 95 378 03 33</a></div>
+    </footer>
+  </main>
+
+  <script>
+    // Текущий год в копирайте
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+  <!--
+  Как заменить логотип:
+  1) Положите файл логотипа (например, logo.png) рядом с этим HTML.
+  2) Установите src у тега <img> внутри .logo, например: <img src="logo.png" alt="Логотип Shokh Estate">.
+  3) Размер логотипа 72×72px (или больше, он подстроится). Рекомендуется PNG или SVG с прозрачным фоном.
+
+  Куда загрузить:
+  — Любой статический хостинг: GitHub Pages, Netlify, Vercel, Cloudflare Pages или ваш сервер.
+
+  -->
+</body>
+</html>
